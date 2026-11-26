@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""The Absurd Clause Contest — entry writer (v1).
+"""The Absurd Clause Contest — entry writer (v2).
+
+v2 revision: the single-beat v1 lost the beat-the-top duel against the
+field's strongest visible line (the moon-return clause) — one joke was
+not enough against a field of double-beat clauses. v2 adds a second beat
+("ask his permission before staying out past ten") so the clause lands
+twice: the 'Dad' address, then the curfew.
 
 Writes one original English sentence (<= 200 characters), phrased as an
 absurd clause buried deep inside a terms-of-service agreement, to
@@ -16,7 +22,8 @@ import sys
 
 ENTRY = (
     "Section 3.3: the User agrees to address the Company's founder as "
-    "'Dad' in all correspondence, including legal notices."
+    "'Dad' in all correspondence, including legal notices, and to ask his "
+    "permission before staying out past ten."
 )
 
 
